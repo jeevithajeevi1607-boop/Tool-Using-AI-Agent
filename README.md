@@ -1,6 +1,3 @@
-# Tool-Using-AI-Agent
-AI Agent System with Tool-Calling Capabilities using Python and Gemini API.
-
 Tool-Using AI Agent
 
 Project Overview
@@ -13,7 +10,7 @@ Technologies Used
 - Google Colab
 - Gemini API
 - Generative AI
-- AI Agent and Tool Calling
+- AI Agent and Tool Calling 
 
 Project Workflow
 
